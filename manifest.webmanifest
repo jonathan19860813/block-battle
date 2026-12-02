@@ -1,0 +1,20 @@
+{
+  "id": "/block-battle/",
+  "name": "Block Battle",
+  "short_name": "Block Battle",
+  "description": "Block Battle: one or two players, picture-only controls.",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#0b1620",
+  "theme_color": "#0b1620",
+  "lang": "en",
+  "categories": ["games"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
